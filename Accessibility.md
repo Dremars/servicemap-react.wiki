@@ -1,14 +1,13 @@
-## General
-### Useful links
+# General
+* Screen reader focus has been on NVDA
+## Useful links
 [https://webaim.org/techniques/keyboard/](https://webaim.org/techniques/keyboard/)
 
 [https://www.w3.org/TR/WCAG20-TECHS/](https://www.w3.org/TR/WCAG20-TECHS/)
 
 [https://www.powermapper.com/tests/screen-readers/aria/](https://www.powermapper.com/tests/screen-readers/aria/)
 
-### General
-* Screen reader focus has been on NVDA
-
+## Elements
 ### Headings
 * Use Headings (h1,h2) to structure your site in meaningful way. Screen readers have a way to move from heading to heading or next heading2 etc. So headings should be used in a way that allows screen reader users to move in a meaningful way.
 * *DO NOT* use h1,h2... for styling purposes. Headings are meant to be used for structural purposes as landmarks etc.
@@ -28,3 +27,6 @@
 * If element contains only icon it should have a aria-label to describe the action
 ### Images
 * Image should contain descriptive alt text or be hidden from screen readers
+
+## Useful tricks
+* Using transparent outline on focus elements shows focus indicator on windows high contrast mode without changing visually anything in normal page
