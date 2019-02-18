@@ -26,3 +26,5 @@
 * If element is not a link element it should have a role="link" to pass the information to screen readers
 ### Icons
 * If element contains only icon it should have a aria-label to describe the action
+### Images
+* Image should contain descriptive alt text or be hidden from screen readers
