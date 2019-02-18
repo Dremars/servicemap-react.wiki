@@ -24,3 +24,5 @@
 ### Links
 * Links are elements that take the user to either new page or completely different part of the current site.
 * If element is not a link element it should have a role="link" to pass the information to screen readers
+### Icons
+* If element contains only icon it should have a aria-label to describe the action
