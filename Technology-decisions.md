@@ -9,6 +9,10 @@ Redux was chosen as the state management tool for the project. Its clear and spe
 * [React redux](https://react-redux.js.org) is used to connect react to redux store
 * [Redux Thunk](https://github.com/reduxjs/redux-thunk) is used too handle fetch-requests that need to be executed asynchronously
 * [Reselect](https://github.com/reduxjs/reselect) is a library that helps redux state management by creating memorised selectors that reduce unnecessary component updating
+
+### Considered options
+Mobx was considered, but we decided to choose the more stricter state management system. Since the project will likely have programmers changing multiple times during development, it would make more sense to choose a system with less freedom and chances for unintended spreading of code. There was also talk about this project getting more unexpected changes which would also support decision to go for Redux to keep the state more managed.
+
 ## Material UI
 Material UI was chosen for this project for it's great accessibility features. Components have inbuilt aria functionality. Themes for easy and unified stylings.
 * Great accessibility built into components
