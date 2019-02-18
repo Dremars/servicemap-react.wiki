@@ -13,3 +13,5 @@ Redux was chosen as the state management tool for the project. Its clear and spe
 Material UI was chosen for this project for it's great accessibility features. Components have inbuilt aria functionality. Themes for easy and unified stylings.
 * Great accessibility built into components
 * Themes for building unified stylings and easy high contrast mode
+### Links
+* [MaterialUI](https://material-ui.com/)
