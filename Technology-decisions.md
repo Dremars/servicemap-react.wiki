@@ -2,6 +2,9 @@
 ## Leaflet
 Leaflet was chosen for it's simplicity and maintainability for what it's meant for. OpenLayers was also considered but since servicemap doesn't require complex drawing tools, Leaflet was chosen for it's easier usability.
 
+### Considered options
+* OpenLayers was considered but deemed unnecessary for this project because of it's complexity wasn't required
+
 ## Redux
 Redux was chosen as the state management tool for the project. Its clear and spesific design constraints and scalability help keep the logic intact and functional in case the product is developed further by different programmers.
 
