@@ -7,7 +7,7 @@
 [https://www.powermapper.com/tests/screen-readers/aria/](https://www.powermapper.com/tests/screen-readers/aria/)
 
 ### General
-* Main screen reader for this project has been NVDA
+* Screen reader focus has been on NVDA
 
 ### Headings
 * Use Headings (h1,h2) to structure your site in meaningful way. Screen readers have a way to move from heading to heading or next heading2 etc. So headings should be used in a way that allows screen reader users to move in a meaningful way.
