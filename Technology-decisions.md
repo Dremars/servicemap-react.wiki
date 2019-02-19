@@ -18,7 +18,7 @@ Mobx was considered, but we decided to choose the more stricter state management
 
 ## Material UI
 Material UI was chosen for this project for it's great accessibility features. Components have inbuilt aria functionality. Themes for easy and unified stylings.
-* Uses material design
+* Uses material design specifications
 * Great accessibility built into components
 * Themes for building unified stylings and easy high contrast mode
 ### Links
