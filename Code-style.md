@@ -1,0 +1,1 @@
+The coding style uses conventions defined by [Airbnb](https://github.com/airbnb/javascript/tree/master/react) as much as possible, to keep the structure coherent throughout the whole project.
